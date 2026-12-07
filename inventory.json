@@ -1,0 +1,12 @@
+{
+  "lab-01": {
+    "patch_status": "pending",
+    "os": "Windows lab",
+    "alert_count": 2
+  },
+  "lab-02": {
+    "patch_status": "current",
+    "os": "Linux lab",
+    "alert_count": 0
+  }
+}
